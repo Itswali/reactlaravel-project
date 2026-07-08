@@ -9,10 +9,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.2",
+    "framer-motion": "^12.42.2",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
+    "react-helmet-async": "^2.0.5",
     "react-router-dom": "^7.18.0",
-    "react-helmet-async": "^2.0.5"
+    "swiper": "^14.0.2",
+    "tailwindcss": "^4.3.2"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.0.1",
