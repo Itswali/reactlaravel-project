@@ -258,7 +258,7 @@ export default function Navbar() {
               { to: '/case-study', label: 'Portfolio' },
               { to: '#',          label: 'Internships' },
               { to: '/blog',      label: 'Blog' },
-              { to: '#',          label: 'LMS' },
+              { to: '/lms',          label: 'LMS' },
             ].map(({ to, label }) => (
               <li key={label} className="nav-link-item group/nav-item relative py-4">
                 <NavGlow />

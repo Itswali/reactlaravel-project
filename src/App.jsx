@@ -23,6 +23,7 @@ const Login            = lazy(() => import('./pages/Login'))
 const Signup           = lazy(() => import('./pages/Signup'))
 const Process = lazy(() => import('./pages/Process'))
 const NotFound         = lazy(() => import('./pages/NotFound'))
+const LMS              = lazy(() => import('./pages/LMS'))
 
 function Loader() {
   return (
@@ -55,6 +56,7 @@ export default function App() {
             <Route path="/contact"            element={<Contact />} />
             <Route path="/login"              element={<Login />} />
             <Route path="/signup"             element={<Signup />} />
+            <Route path="/lms"             element={<LMS />} />
             <Route path="*"                   element={<NotFound />} />
           </Routes>
         </Suspense>
