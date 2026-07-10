@@ -23,6 +23,7 @@ const Login            = lazy(() => import('./pages/Login'))
 const Signup           = lazy(() => import('./pages/Signup'))
 const Careers = lazy(() => import('./pages/Careers'))
 const Process = lazy(() => import('./pages/Process'))
+const Lms = lazy(() => import('./pages/LMS'))
 const PrivacyPolicy    = lazy(() => import('./pages/PrivacyPolicy'))
 const TermsConditions  = lazy(() => import('./pages/TermsConditions'))
 const RefundPolicy     = lazy(() => import('./pages/RefundPolicy'))
@@ -48,6 +49,7 @@ export default function App() {
             <Route path="/"                   element={<Home />} />
             <Route path="/about"              element={<About />} />
             <Route path="/services"           element={<Services />} />
+            <Route path="/services/lms"           element={<Lms />} />
             <Route path="/service-details"    element={<ServiceDetails />} />
             <Route path="/pricing"            element={<Pricing />} />
             <Route path="/team"               element={<Team />} />
