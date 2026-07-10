@@ -2,7 +2,7 @@ import heroPoster from "../../assets/hero.png";
 import heroVideo from "../../assets/getty-watch.mp4";
 
 const CheckIcon = () => (
-  <span className="inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-[#C8F55B]/20">
+  <span className="inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-[#C8F55B]/30">
     <svg
       xmlns="http://www.w3.org/2000/svg"
       width="11"
@@ -12,7 +12,7 @@ const CheckIcon = () => (
     >
       <path
         d="M4.81661 7.25605L10.2491 1.92144C10.5836 1.5959 10.5836 1.0697 10.2491 0.744158C9.91446 0.418614 9.37363 0.418614 9.03904 0.744158L4.2116 5.49012L1.96096 3.28807C1.62636 2.96253 1.08554 2.96253 0.750945 3.28807C0.416352 3.61362 0.416352 4.13982 0.750945 4.46536L3.6066 7.25605C3.77347 7.41841 3.99253 7.5 4.2116 7.5C4.43067 7.5 4.64974 7.41841 4.81661 7.25605Z"
-        fill="white"
+        fill="#C8F55B"
       />
     </svg>
   </span>
@@ -148,9 +148,9 @@ export default function Hero() {
           className="flex items-center gap-3 text-left"
         >
           <CheckIcon />
-          <span className="text-[15px] text-white/70">
-            {item}
-          </span>
+          <span style={{ color: 'rgba(255,255,255,0.9)' }} className="text-[15px] font-medium">
+  {item}
+</span>
         </li>
       ))}
     </ul>
@@ -197,29 +197,30 @@ export default function Hero() {
 
     <a
       href="#"
-      className="
-        flex
-        h-[60px]
-        items-center
-        justify-center
-        rounded-full
-        border
-        border-white/20
-        bg-white/10
-        px-10
-        text-[17px]
-        font-medium
-        text-white
-        backdrop-blur-xl
-        transition
-        duration-300
-        hover:bg-white/20
+  className="
+    flex
+    h-[60px]
+    items-center
+    justify-center
+    rounded-full
+    border
+    border-white/40
+    bg-white/15
+    px-10
+    text-[17px]
+    font-semibold
+    text-white
+    backdrop-blur-xl
+    transition
+    duration-300
+    hover:bg-white/25
+    hover:border-white/60
 
-        lg:w-auto
-      "
-    >
-      Watch now
-    </a>
+    lg:w-auto
+  "
+>
+  Watch now
+</a>
   </div>
 </div>
 

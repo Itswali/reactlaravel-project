@@ -81,6 +81,7 @@
   animation: heroGradientMove 10s ease-in-out infinite;
 }
 
+
 @keyframes heroGradientMove {
   0% {
     background-position: 0% center;
