@@ -22,7 +22,9 @@ export default function CTA() {
       <div className="main-container">
         <div className="flex flex-col items-center justify-between lg:flex-row">
           <div className="w-full space-y-5 text-center lg:max-w-[476px] lg:text-left xl:max-w-[650px]">
-            <span className="badge badge-green">Get started</span>
+            <span className="btn btn-md btn-green h-7 w-full max-[376px]:w-[97%] md:w-[28%] lg:w-auto">
+          Get started
+        </span>
             <div className="space-y-3">
               <h2 className="text-heading-5 text-secondary sm:text-heading-4 dark:text-accent lg:text-heading-2">
                 Start tracking smarter today

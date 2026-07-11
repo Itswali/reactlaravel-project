@@ -74,8 +74,8 @@ export default function Testimonials() {
           onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
           breakpoints={{
             0: { slidesPerView: 1.1, centeredSlides: true },
-            768: { slidesPerView: 2 },
-            1200: { slidesPerView: 3 },
+            768: { slidesPerView: 2.2, centeredSlides: true },
+            1200: { slidesPerView: 3.4, centeredSlides: true },
           }}
         >
           {reviews.map((review, i) => {
@@ -83,7 +83,13 @@ export default function Testimonials() {
 
             return (
               <SwiperSlide key={review.name}>
-                <div className="relative h-[420px] overflow-hidden rounded-[24px] bg-background-2 dark:bg-background-8">
+                <div
+                  className={`relative h-[420px] overflow-hidden rounded-[24px] transition-colors duration-500 ${
+                    isActive
+                      ? "bg-secondary"
+                      : "bg-background-2 dark:bg-background-8"
+                  }`}
+                >
                   {isActive && (
                     <div
                       aria-hidden="true"
@@ -102,16 +108,30 @@ export default function Testimonials() {
                       className="mb-8 h-14 w-14 rounded-full object-cover"
                     />
 
-                    <p className="mb-10 text-lg leading-9 text-secondary/70 dark:text-accent/70">
+                    <p
+                      className={`mb-10 text-lg leading-9 ${
+                        isActive
+                          ? "text-accent/80"
+                          : "text-secondary/70 dark:text-accent/70"
+                      }`}
+                    >
                       "{review.text}"
                     </p>
 
                     <div className="mt-auto">
-                      <h4 className="text-xl font-medium text-secondary dark:text-accent">
+                      <h4
+                        className={`text-xl font-medium ${
+                          isActive ? "text-accent" : "text-secondary dark:text-accent"
+                        }`}
+                      >
                         {review.name}
                       </h4>
 
-                      <p className="mt-2 text-secondary/60 dark:text-accent/60">
+                      <p
+                        className={`mt-2 ${
+                          isActive ? "text-accent/60" : "text-secondary/60 dark:text-accent/60"
+                        }`}
+                      >
                         {review.title}
                       </p>
                     </div>
